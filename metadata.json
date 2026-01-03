@@ -1,0 +1,7 @@
+{
+  "name": "Copy of StudentStash - Smart Campus Finance",
+  "description": "A comprehensive finance management suite designed specifically for university students. Track expenses, manage monthly budgets, and set savings goals with ease.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
